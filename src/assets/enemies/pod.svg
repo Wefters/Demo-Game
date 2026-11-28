@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="epo1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="55%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#052e16"/>
+    </linearGradient>
+  </defs>
+  <!-- Spiked bio-mine pod -->
+  <polygon points="48,6 58,24 78,18 72,38 90,48 72,58 78,78 58,72 48,90 38,72 18,78 24,58 6,48 24,38 18,18 38,24" fill="url(#epo1)" stroke="#bbf7d0" stroke-width="1.5"/>
+  <circle cx="48" cy="48" r="15" fill="#052e16" stroke="#4ade80" stroke-width="1.8"/>
+  <circle cx="48" cy="48" r="7" fill="#fef08a"/>
+</svg>

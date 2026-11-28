@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <linearGradient id="ed1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="55%" stop-color="#be123c"/>
+      <stop offset="100%" stop-color="#4c0519"/>
+    </linearGradient>
+  </defs>
+  <!-- Swept bio-mandibles facing left -->
+  <polygon points="8,48 44,14 84,22 58,38 78,48 58,58 84,74 44,82" fill="url(#ed1)" stroke="#fda4af" stroke-width="1.6"/>
+  <polygon points="22,48 48,32 66,48 48,64" fill="#1f0711" stroke="#fb7185" stroke-width="1.4"/>
+  <!-- Glowing optic core -->
+  <circle cx="38" cy="48" r="7" fill="#fecdd3"/>
+  <circle cx="36" cy="48" r="3.5" fill="#ffffff"/>
+  <!-- Rear bio-thrusters -->
+  <polygon points="74,26 90,22 82,34" fill="#fda4af" opacity="0.8"/>
+  <polygon points="74,70 90,74 82,62" fill="#fda4af" opacity="0.8"/>
+</svg>

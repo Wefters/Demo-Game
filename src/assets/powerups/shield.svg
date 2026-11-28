@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <radialGradient id="psh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#060d20"/>
+    </radialGradient>
+    <linearGradient id="pshb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <polygon points="30,6 66,6 90,30 90,66 66,90 30,90 6,66 6,30" fill="url(#psh)" stroke="url(#pshb)" stroke-width="3"/>
+  <circle cx="48" cy="48" r="30" fill="none" stroke="#60a5fa" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="10 6"/>
+  <!-- Aegis crest -->
+  <path d="M48,20 L70,29 V47 C70,62 59,72 48,77 C37,72 26,62 26,47 V29 Z" fill="#3b82f6" fill-opacity="0.85" stroke="#ffffff" stroke-width="2.2"/>
+  <path d="M48,27 L62,33 V46 C62,56 55,63 48,67" fill="none" stroke="#dbeafe" stroke-width="2" stroke-linecap="round"/>
+</svg>

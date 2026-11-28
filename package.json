@@ -7,13 +7,16 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "format": "prettier --write src/ index.html"
+    "format": "prettier --write src/ index.html",
+    "wefter:before:build": "pnpm build"
   },
   "dependencies": {
     "@wefterjs/app": "link:../Plugins/App",
     "@wefterjs/core": "link:../Wefter/packages/core",
+    "@wefterjs/device": "link:../Plugins/Device",
     "@wefterjs/haptics": "link:../Plugins/Haptics",
     "@wefterjs/screen": "link:../Plugins/Screen",
+    "@wefterjs/share": "link:../Plugins/Share",
     "@wefterjs/storage": "link:../Plugins/Storage"
   },
   "devDependencies": {

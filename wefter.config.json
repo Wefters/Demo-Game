@@ -1,10 +1,17 @@
 {
-  "plugins": ["@wefterjs/app", "@wefterjs/haptics", "@wefterjs/screen", "@wefterjs/storage"],
+  "plugins": [
+    "@wefterjs/app",
+    "@wefterjs/device",
+    "@wefterjs/haptics",
+    "@wefterjs/screen",
+    "@wefterjs/share",
+    "@wefterjs/storage"
+  ],
   "pluginsDir": "node_modules",
   "webDir": "dist",
   "environments": {
     "development": {
-      "appId": "dev.sandip.wefter.game",
+      "appId": "dev.wefter.game",
       "appName": "Wefter Game (Dev)"
     },
     "production": {
@@ -12,7 +19,14 @@
       "appName": "Wefter Game"
     }
   },
-  "launchBackground": "#0B0F1A",
+  "launchBackground": "#070B14",
+  "splash": {
+    "source": "splash",
+    "minDuration": 3000,
+    "maxDuration": 5000,
+    "dismissOn": "ready",
+    "transition": "fade"
+  },
   "orientation": "landscape",
   "profile": "game"
 }

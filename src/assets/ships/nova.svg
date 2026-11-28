@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 96">
+  <defs>
+    <linearGradient id="sn1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="45%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <linearGradient id="sn2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer arc-wing fins -->
+  <path d="M24,10 Q72,14 96,34 L62,40 L20,24 Z" fill="#1e293b" stroke="#fbbf24" stroke-width="1.6"/>
+  <path d="M24,86 Q72,82 96,62 L62,56 L20,72 Z" fill="#1e293b" stroke="#fbbf24" stroke-width="1.6"/>
+  <!-- Golden reactor ring -->
+  <circle cx="48" cy="48" r="18" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+  <circle cx="48" cy="48" r="11" fill="#0f172a" stroke="#5ee7c4" stroke-width="2"/>
+  <circle cx="48" cy="48" r="5" fill="url(#sn2)"/>
+  <!-- Main experimental fuselage -->
+  <polygon points="124,48 82,30 34,34 24,48 34,62 82,66" fill="url(#sn1)" fill-opacity="0.9" stroke="#fef3c7" stroke-width="1.4"/>
+  <!-- Canopy -->
+  <polygon points="104,48 82,40 66,43 66,53 82,56" fill="#0f172a" stroke="#5ee7c4" stroke-width="1.5"/>
+  <polygon points="98,48 83,43 72,45 72,49" fill="#a7f3d0" opacity="0.85"/>
+</svg>

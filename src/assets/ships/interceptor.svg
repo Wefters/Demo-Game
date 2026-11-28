@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 96">
+  <defs>
+    <linearGradient id="si1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="45%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="si2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#5ee7c4"/>
+    </linearGradient>
+  </defs>
+  <!-- Swept wing pylons -->
+  <polygon points="18,14 68,36 44,44 12,24" fill="#1e293b" stroke="#5ee7c4" stroke-opacity="0.6" stroke-width="1.4"/>
+  <polygon points="18,82 68,60 44,52 12,72" fill="#1e293b" stroke="#5ee7c4" stroke-opacity="0.6" stroke-width="1.4"/>
+  <!-- Wingtip cannons -->
+  <rect x="46" y="21" width="22" height="4" rx="1.5" fill="#64748b"/>
+  <rect x="46" y="71" width="22" height="4" rx="1.5" fill="#64748b"/>
+  <!-- Main delta fuselage -->
+  <polygon points="122,48 74,26 24,30 14,48 24,66 74,70" fill="url(#si1)" stroke="#e2e8f0" stroke-opacity="0.7" stroke-width="1.5"/>
+  <!-- Dorsal spine & panel lines -->
+  <polygon points="96,48 54,36 28,42 28,54 54,60" fill="#334155" opacity="0.55"/>
+  <line x1="32" y1="48" x2="112" y2="48" stroke="#0f172a" stroke-opacity="0.45" stroke-width="1.4"/>
+  <!-- Glowing intake vents -->
+  <polygon points="24,34 44,36 40,42 20,40" fill="url(#si2)"/>
+  <polygon points="24,62 44,60 40,54 20,56" fill="url(#si2)"/>
+  <!-- Cockpit canopy -->
+  <polygon points="98,48 76,39 58,42 58,54 76,57" fill="#0f172a" stroke="#5ee7c4" stroke-width="1.5"/>
+  <polygon points="92,48 75,42 64,44 64,49 78,49" fill="#a7f3d0" opacity="0.75"/>
+  <!-- Rear thruster nozzles -->
+  <rect x="10" y="39" width="10" height="6" rx="2" fill="#0f172a" stroke="#5ee7c4" stroke-width="1"/>
+  <rect x="10" y="51" width="10" height="6" rx="2" fill="#0f172a" stroke="#5ee7c4" stroke-width="1"/>
+</svg>

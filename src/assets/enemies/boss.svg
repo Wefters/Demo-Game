@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" fill="none">
+  <defs>
+    <linearGradient id="hull" x1="20" y1="20" x2="172" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff5c7a"/>
+      <stop offset="50%" stop-color="#4c1d4b"/>
+      <stop offset="100%" stop-color="#17112b"/>
+    </linearGradient>
+  </defs>
+  <!-- Forward turret barrels -->
+  <rect x="20" y="64" width="32" height="10" rx="3" fill="#475569"/>
+  <rect x="16" y="66" width="10" height="6" rx="2" fill="#ffb86b"/>
+  <rect x="20" y="118" width="32" height="10" rx="3" fill="#475569"/>
+  <rect x="16" y="120" width="10" height="6" rx="2" fill="#ffb86b"/>
+  <!-- Main dreadnought hull -->
+  <path d="M16 96L56 56L78 20L142 32L174 68L160 96L174 124L142 160L78 172L56 136L16 96Z" fill="url(#hull)" stroke="#ff9eb1" stroke-width="3"/>
+  <!-- Armor ribs -->
+  <path d="M74 36L128 44L146 72L116 74L74 36Z" fill="#241336" stroke="#ff5c7a" stroke-opacity="0.5" stroke-width="1.5"/>
+  <path d="M74 156L128 148L146 120L116 118L74 156Z" fill="#241336" stroke="#ff5c7a" stroke-opacity="0.5" stroke-width="1.5"/>
+  <!-- Reactor core -->
+  <circle cx="96" cy="96" r="30" fill="#110b22" stroke="#ffb86b" stroke-width="3"/>
+  <circle cx="92" cy="96" r="15" fill="#ff5c7a"/>
+  <circle cx="89" cy="96" r="7" fill="#fde68a"/>
+</svg>

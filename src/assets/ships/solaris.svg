@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 96">
+  <defs>
+    <linearGradient id="ssol1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="45%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+  </defs>
+  <path d="M22,8 Q82,14 106,36 L64,42 L16,24 Z" fill="#1c1917" stroke="#fde047" stroke-width="1.8"/>
+  <path d="M22,88 Q82,82 106,60 L64,54 L16,72 Z" fill="#1c1917" stroke="#fde047" stroke-width="1.8"/>
+  <polygon points="126,48 80,28 26,34 14,48 26,62 80,68" fill="url(#ssol1)" stroke="#fef08a" stroke-width="1.6"/>
+  <circle cx="52" cy="48" r="10" fill="#0c0a09" stroke="#fde047" stroke-width="2"/>
+  <circle cx="52" cy="48" r="5" fill="#ffffff"/>
+  <polygon points="104,48 82,40 68,43 68,53 82,56" fill="#0c0a09" stroke="#fde047" stroke-width="1.5"/>
+</svg>

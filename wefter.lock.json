@@ -4,6 +4,10 @@
       "resolved": "0.0.1",
       "integrity": "sha256-d304e153b76dff8707206ca4c7754daa01717a822ad29b241742ffe6b24432a4"
     },
+    "device": {
+      "resolved": "0.0.2",
+      "integrity": "sha256-a19e27f5c666966a9e3e78044e55b5a1a76c07e3ae462e4d0ae036ff1334f6ec"
+    },
     "haptics": {
       "resolved": "0.0.1",
       "integrity": "sha256-027497e24032e7813a27d18e94c992d22e1909af97bef4ed392877056a095921"
@@ -12,10 +16,14 @@
       "resolved": "0.0.2",
       "integrity": "sha256-4327d8091795a0a17fbfb3a75fb6b739031761d9896d0e4c093d45ae69a84e38"
     },
+    "share": {
+      "resolved": "0.0.2",
+      "integrity": "sha256-7194f5119b326fb74150f5ad450038909c5a8f7d7ea2f3a8c5689bd16880dd5f"
+    },
     "storage": {
       "resolved": "0.0.1",
       "integrity": "sha256-e375d3c064a7fb1669930ed9653a319b06e18aaccf59910b0e267b693ad7e87f"
     }
   },
-  "syncedAt": "2026-11-28T08:16:29.479Z"
+  "syncedAt": "2026-11-28T12:26:33.394Z"
 }

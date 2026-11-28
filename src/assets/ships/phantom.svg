@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 96">
+  <defs>
+    <linearGradient id="sp1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="sp2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#e879f9"/>
+    </linearGradient>
+  </defs>
+  <!-- Forward-swept razor blades -->
+  <polygon points="94,16 42,26 16,12 36,38 72,38" fill="url(#sp1)" stroke="#c084fc" stroke-width="1.5"/>
+  <polygon points="94,80 42,70 16,84 36,58 72,58" fill="url(#sp1)" stroke="#c084fc" stroke-width="1.5"/>
+  <!-- Plasma edge strips -->
+  <polyline points="88,19 44,28 22,17" fill="none" stroke="url(#sp2)" stroke-width="2"/>
+  <polyline points="88,77 44,68 22,79" fill="none" stroke="url(#sp2)" stroke-width="2"/>
+  <!-- Stealth needle fuselage -->
+  <polygon points="124,48 76,34 20,38 14,48 20,58 76,62" fill="#1e1b4b" stroke="#e879f9" stroke-opacity="0.7" stroke-width="1.4"/>
+  <!-- Glowing phase core -->
+  <polygon points="64,48 44,41 30,48 44,55" fill="url(#sp2)"/>
+  <circle cx="46" cy="48" r="3.5" fill="#fdf4ff"/>
+  <!-- Canopy slit -->
+  <polygon points="104,48 80,42 68,45 68,51 80,54" fill="#090d16" stroke="#c084fc" stroke-width="1.4"/>
+  <polygon points="98,48 81,44 74,46 74,48" fill="#f0abfc" opacity="0.85"/>
+</svg>

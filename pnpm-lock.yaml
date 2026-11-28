@@ -18,12 +18,18 @@ importers:
       '@wefterjs/core':
         specifier: link:../Wefter/packages/core
         version: link:../Wefter/packages/core
+      '@wefterjs/device':
+        specifier: link:../Plugins/Device
+        version: link:../Plugins/Device
       '@wefterjs/haptics':
         specifier: link:../Plugins/Haptics
         version: link:../Plugins/Haptics
       '@wefterjs/screen':
         specifier: link:../Plugins/Screen
         version: link:../Plugins/Screen
+      '@wefterjs/share':
+        specifier: link:../Plugins/Share
+        version: link:../Plugins/Share
       '@wefterjs/storage':
         specifier: link:../Plugins/Storage
         version: link:../Plugins/Storage

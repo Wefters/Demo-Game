@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 96">
+  <defs>
+    <linearGradient id="sv1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="50%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="sv2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#ffb86b"/>
+    </linearGradient>
+  </defs>
+  <!-- Heavy armored wing sponsons -->
+  <polygon points="20,10 78,24 88,36 22,34" fill="#334155" stroke="#ffb86b" stroke-width="1.6"/>
+  <polygon points="20,86 78,72 88,60 22,62" fill="#334155" stroke="#ffb86b" stroke-width="1.6"/>
+  <!-- Twin heavy rail barrels -->
+  <rect x="68" y="18" width="32" height="7" rx="2" fill="#64748b" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="68" y="71" width="32" height="7" rx="2" fill="#64748b" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="99" cy="21.5" r="2.5" fill="#ffb86b"/>
+  <circle cx="99" cy="74.5" r="2.5" fill="#ffb86b"/>
+  <!-- Armored main hull -->
+  <polygon points="120,48 92,30 22,28 12,48 22,68 92,66" fill="url(#sv1)" stroke="#f8fafc" stroke-opacity="0.55" stroke-width="1.6"/>
+  <!-- Amber armor trim -->
+  <polygon points="88,34 40,34 32,40 82,40" fill="url(#sv2)" opacity="0.9"/>
+  <polygon points="88,62 40,62 32,56 82,56" fill="url(#sv2)" opacity="0.9"/>
+  <!-- Reinforced bridge canopy -->
+  <polygon points="94,48 74,40 52,42 52,54 74,56" fill="#0f172a" stroke="#ffb86b" stroke-width="1.6"/>
+  <polygon points="88,48 73,43 58,44 58,49" fill="#fde68a" opacity="0.8"/>
+  <!-- Heavy thruster block -->
+  <rect x="8" y="36" width="12" height="10" rx="2" fill="#0f172a" stroke="#ffb86b" stroke-width="1.2"/>
+  <rect x="8" y="50" width="12" height="10" rx="2" fill="#0f172a" stroke="#ffb86b" stroke-width="1.2"/>
+</svg>
