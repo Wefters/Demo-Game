@@ -1,0 +1,3 @@
+overrides:
+  '@wefterjs/core': link:../Wefter/packages/core
+  '@wefterjs/devtools': link:../Wefter/packages/devtools

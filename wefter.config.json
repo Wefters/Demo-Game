@@ -1,0 +1,18 @@
+{
+  "plugins": ["@wefterjs/app", "@wefterjs/haptics", "@wefterjs/screen", "@wefterjs/storage"],
+  "pluginsDir": "node_modules",
+  "webDir": "dist",
+  "environments": {
+    "development": {
+      "appId": "dev.sandip.wefter.game",
+      "appName": "Wefter Game (Dev)"
+    },
+    "production": {
+      "appId": "com.wefter.game",
+      "appName": "Wefter Game"
+    }
+  },
+  "launchBackground": "#0B0F1A",
+  "orientation": "landscape",
+  "profile": "game"
+}
