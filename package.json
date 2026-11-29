@@ -8,7 +8,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "format": "prettier --write src/ index.html",
-    "wefter:before:build": "pnpm build"
+    "wefter:build:before": "pnpm build"
   },
   "dependencies": {
     "@wefterjs/app": "link:../Plugins/App",
